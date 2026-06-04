@@ -56,7 +56,7 @@ Both modules are powered by a laptop USB (for the prototype). Each ESP sends its
 ---
 
 ## 📁 Repository Structure
-
+```text
 SMARTSHIELD/
 ├── PulseSensor/
 │   └── PulseSensor.ino        # Firmware for the dedicated Heart Rate ESP8266
